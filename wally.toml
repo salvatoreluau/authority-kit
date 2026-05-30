@@ -1,0 +1,18 @@
+[package]
+name = "salvatoreluau/authoritykit"
+description = "Server-authoritative Roblox Luau toolkit for secure quests, currency, inventory, remotes and DataStore persistence."
+version = "0.1.0"
+license = "MIT"
+authors = ["Salvatore <https://github.com/salvatoreluau>"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+exclude = [
+	".github",
+	"docs",
+	"examples",
+	"scripts",
+	"tests",
+]
+
+[dependencies]

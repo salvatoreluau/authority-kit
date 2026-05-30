@@ -1,0 +1,16 @@
+{
+  "name": "AuthorityKitTests",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "AuthorityKit": {
+        "$path": "src/ReplicatedStorage/AuthorityKit"
+      }
+    },
+    "ServerScriptService": {
+      "Tests": {
+        "$path": "tests"
+      }
+    }
+  }
+}

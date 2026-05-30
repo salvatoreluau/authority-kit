@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+Packages/
+sourcemap.json
+*.log
+
+.vscode/
+.idea/

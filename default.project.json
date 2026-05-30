@@ -1,0 +1,23 @@
+{
+  "name": "AuthorityKit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "AuthorityKit": {
+        "$path": "src/ReplicatedStorage/AuthorityKit"
+      }
+    },
+    "ServerScriptService": {
+      "AuthorityKitServer": {
+        "$path": "src/ServerScriptService/AuthorityKitServer"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "AuthorityKitClient": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/AuthorityKitClient.client.luau"
+        }
+      }
+    }
+  }
+}
